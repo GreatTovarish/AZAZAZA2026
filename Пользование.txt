@@ -1,0 +1,21 @@
+Инструкция по запуску.
+1. Создание БД. Вставьте данный код в SQL ServerManager:
+
+CREATE DATABASE University;
+USE University;
+CREATE TABLE Students (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    FirstName NVARCHAR(50) NOT NULL,
+    LastName NVARCHAR(50) NOT NULL,
+    BirthDate DATE
+);
+INSERT INTO Students (FirstName, LastName, BirthDate) VALUES
+('Иван', 'Иванов', '2000-05-15'),
+('Мария', 'Петрова', '2001-08-22');
+
+
+2. Запустите проет через VisualStudio
+3. После открытия проекта нажмите f5 для запуска
+Описание работы с интерфейсом:
+Нажмите кнопку Звгшрузить студентом чтобы вывести студентов из БД
+Нажмите на кнопку добавить тестового чтобы занести тестовый шаблон студента в БД
